@@ -1,7 +1,5 @@
 {
-  "checked_at": "2026-12-06T10:49:43+00:00",
-  "ok": true,
-  "error": null,
-  "source": "Official state election offices via Open America",
-  "states": 2
+  "checked_at": "2026-12-06T18:56:04+00:00",
+  "ok": false,
+  "error": "The read operation timed out"
 }
