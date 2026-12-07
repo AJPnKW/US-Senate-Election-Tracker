@@ -1,61 +1,51 @@
 {
   "source_validated": true,
   "source": "Official state election offices via Open America",
-  "updated_at": "2026-11-30T21:30:18+00:00",
+  "updated_at": "2026-11-04T01:39:00+00:00",
   "stale": false,
-  "live": false,
+  "live": true,
   "races": [
+    {
+      "state": "IA",
+      "candidates": [
+        {
+          "name": "Sample Candidate Q",
+          "party": "R",
+          "votes": 653056
+        },
+        {
+          "name": "Sample Candidate R",
+          "party": "D",
+          "votes": 644060
+        }
+      ],
+      "reporting_pct": 88.0,
+      "called_party": null,
+      "updated_at": "2026-11-04T01:39:00+00:00",
+      "source": "Official state election offices via Open America"
+    },
     {
       "state": "NC",
       "candidates": [
         {
-          "name": "Roy Cooper",
+          "name": "Sample Candidate S",
           "party": "D",
-          "votes": 2480649
+          "votes": 2594049
         },
         {
-          "name": "Michael Whatley",
+          "name": "Sample Candidate T",
           "party": "R",
-          "votes": 1648867
+          "votes": 2488733
         },
         {
-          "name": "Shannon W. Bray",
+          "name": "Sample Candidate U",
           "party": "O",
-          "votes": 56085
-        },
-        {
-          "name": "Michael Dublin",
-          "party": "O",
-          "votes": 36713
+          "votes": 38008
         }
       ],
-      "reporting_pct": 100.0,
+      "reporting_pct": 92.5,
       "called_party": null,
-      "updated_at": "2026-11-30T21:30:18+00:00",
-      "source": "Official state election offices via Open America"
-    },
-    {
-      "state": "TX",
-      "candidates": [
-        {
-          "name": "James Talarico",
-          "party": "D",
-          "votes": 5444982
-        },
-        {
-          "name": "Ken Paxton",
-          "party": "R",
-          "votes": 4249373
-        },
-        {
-          "name": "Ted Brown",
-          "party": "O",
-          "votes": 190237
-        }
-      ],
-      "reporting_pct": 100.0,
-      "called_party": null,
-      "updated_at": "2026-11-30T21:30:18+00:00",
+      "updated_at": "2026-11-04T01:39:00+00:00",
       "source": "Official state election offices via Open America"
     }
   ]
